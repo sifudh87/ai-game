@@ -1,0 +1,7 @@
+# Godot generated cache
+.godot/
+# User-specific files
+*.tmp
+*.log
+# Exported builds
+builds/
