@@ -8,7 +8,7 @@
 
 用 Godot 4.7.2 导入本目录的 `project.godot`，首次打开时等素材导入完成，然后按 `F5` 运行。主场景是 `scenes/shop_2d.tscn`。
 
-Windows 下也可以把 `GODOT_EXE` 设为自己的 Godot 可执行文件路径，再通过 `启动游戏.cmd` 启动。
+Windows 下双击 `启动游戏.cmd` 即可启动。脚本会先导入素材，首次运行需要稍等片刻。如果脚本找不到 Godot，请将 `GODOT_EXE` 设为 Godot 4.7.2 可执行文件的完整路径。
 
 ## 玩法
 
